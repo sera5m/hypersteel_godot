@@ -183,3 +183,37 @@ Secret shotgun ammo, an in-world chemical round rather than a real-world brand o
 - Each enemy hit by a delirium shell has a 1/50 chance to trigger the hat man.
 - The hat man appears right next to the enemy as a shadow of pure darkness.
 - He tips his hat, and the enemy instantly gibs into pink instead of their normal blood, oil, or other gore.
+
+---
+
+## The Chad Neckbeard, Wandering Blade (idea, 2026-12-01)
+
+![Virgin incel vs Chad Neckbeard meme](images/chad-neckbeard.jpg)
+
+**Exact prompt from design discussion:** "I feel like this could be a really funny gag I could do in my game" / "'mlady *Parries entire machine gun volley*" / "Probably add the image and the idea in the funny secrets for an idea"
+
+Idea only, not decided. Rare secret NPC: a dead-serious swordmaster in fedora, trenchcoat, cargo shorts and flip-flops who is genuinely one of the best duelists in the game. Says "m'lady" with total sincerity. Played straight, like the other secrets: he is kind, content, and lethal.
+
+- Parries entire machine-gun volleys with a katana, then hands the bullets back sorted by caliber.
+- Refuses firearms ("a coward's art"). Pairs with Enduring's mirror rule: honor buff if the player fights melee-only, leaves if the player shoots a downed enemy.
+- Talk to him mid-fight and he lists the 20 ways he has worked out to cut you down.
+- Weakness gag: anime spoilers stun him for 3 seconds.
+
+### Draft sheet (first-pass guesses, tune later)
+
+| Field | Value | Notes |
+|---|---|---|
+| Mass | 113 kg / 110 bare | 250 lb of warrior strength |
+| LiftKg | 180 | |
+| Agility / Speed | 1.6 / 0.85 | flip-flops tax |
+| Stamina / Strength | 1.4 / 1.5 | katana training made him strong |
+| UseTime | 0.7 | instant draw |
+| Range (pref/close/far) | 2.5 / 1.5 / 6 m | |
+| WantsHighGround | true | classic |
+| PingsOnSight | true | "m'lady" |
+| HasTeamComms | false | lone wolf |
+| FearResist | 1.0 | perfectly content with his life |
+| Armor (trenchcoat, inherent) | level 1, 15 plate HP | kinetic 0.9, thermal 1.2, toxic 0.6 |
+| Vision reactionMul | 0.6 | parry reflexes |
+
+Parry-return has no stat field yet; would live in `NpcReflex` next to `TryHitRoll` (e.g. `TryParryReturn`).
